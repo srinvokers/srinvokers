@@ -60,7 +60,7 @@ I build free, open-source tools. My main project is **BluuConvert** — a self-h
 ## Currently
 
 - Building **BluuConvert** — free, self-hosted document conversion
-- Contributing to open-source projects with [minaverse](https://github.com/minaverse)
+- Learning web3
 
 ## Connect with me
 
