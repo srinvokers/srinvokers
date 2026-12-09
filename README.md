@@ -57,9 +57,6 @@ I build free, open-source tools. My main project is **BluuConvert** — a self-h
 ![GitHub followers](https://img.shields.io/github/followers/srinvokers?logo=github)
 ![Total stars](https://img.shields.io/github/stars/srinvokers)
 
-![srinvokers's GitHub stats](https://github-readme-stats.vercel.app/api?username=srinvokers&show_icons=true&theme=default)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=srinvokers&layout=compact&theme=default)
-
 ## Currently
 
 - Building **BluuConvert** — free, self-hosted document conversion
