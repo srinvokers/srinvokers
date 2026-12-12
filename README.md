@@ -52,6 +52,7 @@ I build free, open-source tools. My main project is **BluuConvert** — a self-h
 - **[Multi-Wallet Balance Dashboard](https://github.com/minaverse/multi-wallet-balance-dashboard)** — added Export CSV for the portfolio ([PR #4](https://github.com/minaverse/multi-wallet-balance-dashboard/pull/4)), merged.
 - **[DCA Simulator](https://github.com/minaverse/dca-simulator)** — IDR toggle, 6 new coins, dark mode, risk metrics, second-coin compare, summary/PNG export ([PR #1](https://github.com/minaverse/dca-simulator/pull/1)), merged.
 - **[SolSafe](https://github.com/minaverse/solsafe)** — fixed a stale-check race condition and validated API-supplied URLs, plus CSP, debug-hook gating, price formatting, holder donut, logo assets, and sidebar reset ([PR #1](https://github.com/minaverse/solsafe/pull/1), [PR #2](https://github.com/minaverse/solsafe/pull/2)), merged.
+- **[Capitalens-AI](https://github.com/minaverse/capitalens-ai)** — added an ErrorBoundary and integer-month KPR validation, plus negative-principal checks, Ollama analysis wiring, a 404 page, CSV number and line-number fixes, and a backup size limit ([PR #2](https://github.com/minaverse/capitalens-ai/pull/2), [PR #3](https://github.com/minaverse/capitalens-ai/pull/3)), merged.
 
 ## GitHub Stats
 
